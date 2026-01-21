@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Healthcare Analytics Portfolio Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header class="hero">
+    <div>
+      <p class="eyebrow">Healthcare Analytics Portfolio</p>
+      <h1>Pharma & Patient Insights Dashboard</h1>
+      <p class="subtitle">
+        A resume-inspired visualization project highlighting ROI impact, prescription lift, adherence trends, and
+        market growth analytics.
+      </p>
+    </div>
+    <div class="hero-card">
+      <h2>Impact Snapshot</h2>
+      <ul>
+        <li><strong>+22%</strong> marketing ROI improvement</li>
+        <li><strong>+17%</strong> NRx conversion in priority territories</li>
+        <li><strong>85%+</strong> forecast accuracy</li>
+        <li><strong>10%</strong> inventory cost reduction</li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="grid">
+      <article class="panel">
+        <h3>Marketing ROI & CPP Improvement</h3>
+        <p class="caption">Cost-per-prescription (CPP) and ROI lift after program optimization.</p>
+        <canvas id="roiChart" height="220"></canvas>
+      </article>
+
+      <article class="panel">
+        <h3>NRx Conversion Drivers</h3>
+        <p class="caption">Contribution of call frequency, messaging, and sampling to new prescriptions.</p>
+        <canvas id="nrxChart" height="220"></canvas>
+      </article>
+
+      <article class="panel">
+        <h3>Therapeutic Shift: TCAs → SSRIs</h3>
+        <p class="caption">Market share movement and adherence advantage for SSRIs.</p>
+        <canvas id="therapyChart" height="220"></canvas>
+      </article>
+
+      <article class="panel">
+        <h3>Patient Flow Variability</h3>
+        <p class="caption">Seasonality and cohort variability across key disease groups.</p>
+        <canvas id="patientFlowChart" height="220"></canvas>
+      </article>
+
+      <article class="panel">
+        <h3>Market Growth by Segment</h3>
+        <p class="caption">CAGR comparison: targeted therapies vs overall market.</p>
+        <canvas id="marketGrowthChart" height="220"></canvas>
+      </article>
+
+      <article class="panel">
+        <h3>Forecast vs Actual Demand</h3>
+        <p class="caption">85%+ accuracy achieved with regression & time-series models.</p>
+        <canvas id="forecastChart" height="220"></canvas>
+      </article>
+    </section>
+
+    <section class="highlight">
+      <div>
+        <h2>Project Applications</h2>
+        <p>
+          This dashboard concept can support pharmaceutical commercial teams, market access leaders, and clinical
+          strategy groups by translating analytical insights into intuitive visual narratives. It mirrors the
+          work delivered across ROI evaluation, prescription analytics, adherence modeling, and market segmentation.
+        </p>
+      </div>
+      <div class="tags">
+        <span>Power BI</span>
+        <span>Tableau</span>
+        <span>Python</span>
+        <span>SQL</span>
+        <span>Time-Series</span>
+        <span>Forecasting</span>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Designed for portfolio demonstration • Healthcare Analytics & Research Focus</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
